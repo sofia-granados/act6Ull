@@ -2,15 +2,13 @@
 
 A new Flutter project.
 
-## Getting Started
+# my pront 
+Trabajar en firebase studiogridview  son 2 columnas por 7 filas
 
-This project is a starting point for a Flutter application.
+en total son 14 imágenes desde GitHub de acuerdo a tu negocio
 
-A few resources to get you started if this is your first Flutter project:
+Cada imagen en la parte inferior tres filas un titulo y un subtitulo y estrellitas, necesito que hagaseso en lenguaje flutter dart, en el appbar en el centro solo quiero que este el nombre de la empresa en color blanco "chofy's pets" y de fondo color #fa672f, aqui las 14 imagenes https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/exam3.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/exam2.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/exam1.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/hisotiral5.jpg,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/hisotrial2.webp,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/historial1.jpg,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/historial3.jpg,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/historial4.1.webp,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/historial4.2.jpg,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/pagina1.2.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/pagina1.3.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/pagina1.5.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/pagina1.png,https://raw.githubusercontent.com/sofia-granados/imagenes-para-flutter-6j-11-febrero-2026/refs/heads/main/pagina2.2.png. necesito que cada imagen tenga un titulo, subtitulo y un icono de estrella abajo del subtitulo, parecido a esta imagen, proporcioname el codigo porfavor
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
